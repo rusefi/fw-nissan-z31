@@ -3,4 +3,4 @@
 //
 
 #define SIGNATURE_HASH 3012445994
-#define TS_SIGNATURE "rusEFI main.2026.12.06.nissan-z31.3012445994"
+#define TS_SIGNATURE "rusEFI main.2026.12.07.nissan-z31.3012445994"
