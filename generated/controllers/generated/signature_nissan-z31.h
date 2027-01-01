@@ -2,5 +2,5 @@
 // CHeaderConsumer was generated automatically by rusEFI tool config_definition-all.jar based on gen_config.sh by SignatureConsumer
 //
 
-#define SIGNATURE_HASH 3138370333
-#define TS_SIGNATURE "rusEFI main.2026.12.31.nissan-z31.3138370333"
+#define SIGNATURE_HASH 1171756971
+#define TS_SIGNATURE "rusEFI main.2027.01.01.nissan-z31.1171756971"
